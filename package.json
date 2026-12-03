@@ -1,0 +1,8 @@
+{
+  "name": "amir-mohammad-birthday-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online Yalda birthday invitation with RSVP admin panel",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
